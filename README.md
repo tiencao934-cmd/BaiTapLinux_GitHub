@@ -8,7 +8,7 @@
 
 ## 2. Môi trường thực hành
 - Hệ điều hành: Ubuntu (WSL2)
-- Git version: da cai dat
+- Git version: da kiem tra bang git --version
 
 ## 3. Các lệnh Linux đã sử dụng
 - `mkdir -p`: tao cau truc thu muc
